@@ -3,10 +3,43 @@
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
     <item
+        android:id="@+id/menu_Perfil"
+        android:title="Perfil"
+        app:showAsAction="ifRoom"
+        android:icon="@drawable/baseline_people">
+    </item>
+
+    <item
+        android:id="@+id/menu_Meu_Carrinho"
+        android:title="meu carrinho"
+        app:showAsAction="ifRoom"
+        android:icon="@drawable/outline_add_shopping_cart">
+    </item>
+
+
+
+
+    <item
+        android:id="@+id/menu_Historico_de_Perfil"
+        android:title="Historico de Pedidos"
+        app:showAsAction="ifRoom"
+        android:icon="@drawable/baseline_history">
+  </item>
+
+    <item
+        android:id="@+id/menu_whatsapp"
+        android:title="Falar com o Vendedor"
+        app:showAsAction="ifRoom"
+        android:icon="@drawable/baseline_whatsapp">
+
+    </item>
+
+    <item
         android:id="@+id/menu_sair"
         android:title="Sair"
         app:showAsAction="ifRoom"
-        android:icon="@drawable/baseline_exit_to_app"
+        android:icon="@drawable/baseline_exit_to_app">
+    </item>
 
 
 </menu>
